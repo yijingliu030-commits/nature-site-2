@@ -1,86 +1,9 @@
-/* Responsive layout overrides: preserves desktop (>1024px) untouched,
-   adapts iPad/tablet (768px-1024px) and phone (<=767px). */
+/* Responsive layout overrides: preserves desktop and iPad (>=768px) untouched,
+   adapts phone screens (<=767px) only. */
 
 html, body {
   overflow-x: clip;
   max-width: 100%;
-}
-
-/* ===== iPad / Tablet (768px - 1024px) ===== */
-@media (max-width: 1024px) and (min-width: 768px) {
-  body, body.catalog {
-    font-size: clamp(14.5px, 1.8vw, 16.5px) !important;
-  }
-
-  body header,
-  body[class] header {
-    height: auto !important;
-    min-height: 64px !important;
-    padding: 8px 3vw !important;
-    gap: 10px !important;
-  }
-
-  header nav {
-    gap: 10px !important;
-    flex-wrap: nowrap !important;
-  }
-
-  body header button,
-  header nav button {
-    font-size: 14px !important;
-    padding: 6px 10px !important;
-    white-space: nowrap !important;
-  }
-
-  body.landing .caption h1,
-  .caption h1,
-  .headline h1,
-  .hero h1 {
-    font-size: clamp(36px, 5.2vw, 56px) !important;
-    line-height: 1.2 !important;
-  }
-
-  .invitation h1 {
-    font-size: clamp(28px, 4.4vw, 44px) !important;
-  }
-
-  .entry h2 {
-    font-size: clamp(28px, 4.2vw, 42px) !important;
-  }
-
-  .mailCopy h2,
-  h2 {
-    font-size: clamp(24px, 3.4vw, 34px) !important;
-  }
-
-  .invitation p,
-  .mailCopy p,
-  .entry p,
-  body.landing .caption p {
-    font-size: clamp(15px, 1.9vw, 17px) !important;
-    line-height: 1.7 !important;
-  }
-
-  .scopegrid {
-    gap: 2.5vw !important;
-  }
-
-  .openedMail .sheet {
-    width: min(680px, 88vw) !important;
-    padding: 36px 7% 32px 10% !important;
-  }
-
-  .observe .plate,
-  .observe canvas {
-    width: min(44vw, 420px) !important;
-    height: min(44vw, 420px) !important;
-  }
-
-  .kivi img.webCode,
-  .kivi .cornView img {
-    max-width: 100% !important;
-    height: auto !important;
-  }
 }
 
 /* ===== Phone (<= 767px) ===== */

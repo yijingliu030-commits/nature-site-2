@@ -59,16 +59,3 @@ button{cursor:pointer;padding:5px 9px;border-radius:12px;transition:.22s}button:
 }
 @keyframes senOpen{from{opacity:0;scale:.91}}
 @keyframes senInk{from{opacity:0;translate:0 6px}}
-
-/* mobile-sensen-scale */
-@media (max-width: 767px) {
-  #dock, #panel, #return { right: 10px; bottom: 10px; }
-  #dock { width: 70px; }
-  #ask { padding: 4px 10px; font-size: 13px; min-height: 28px; }
-  #mini, #opts { width: 24px; min-height: 24px; font-size: 13px; }
-  #bubble { width: min(210px, 72vw); font-size: 13.5px; padding: 9px 12px; }
-  #panel { width: calc(100vw - 16px); height: min(74dvh, 520px); padding: 10px; border-radius: 18px; }
-  #portrait { width: 48px; }
-  #name { font-size: 16px; }
-  #log { font-size: 14.5px; line-height: 1.6; }
-}

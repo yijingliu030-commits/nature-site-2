@@ -200,7 +200,7 @@ function cardDesk(){
  <div><img class="webCode" src="ar/kivi/qr.png" alt="KiviCube">${L('微信或相机扫码','WeChat or camera')}</div>
  <a class="kiviMobile" href="${url}" target="_blank" rel="noopener noreferrer">${L('在手机或 iPad 上打开 AR','Open AR on this device')}</a>
  </div>
- <button class="arPlay">▶　${L('预览 AR 效果','Preview AR')}</button></div>
+ <button class="arPlay"><svg width="11" height="12" viewBox="0 0 11 12" fill="currentColor" aria-hidden="true" style="vertical-align:-1px;margin-right:6px"><path d="M1 1l9 5-9 5z"/></svg>${L('预览 AR 效果','Preview AR')}</button></div>
  <button class="cornView" type="button"><img src="ar/kivi/corn.jpg" alt="${cards[0][1]}"><span>${L('点我放大识别卡','Enlarge the card')}</span></button>
  </div>
  <div class="kiviDownloads">${cards.map(([key,title],i)=>`<div class="cardPick">

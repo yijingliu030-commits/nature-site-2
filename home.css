@@ -1,0 +1,84 @@
+.landing header .avatar{border-radius:50%;overflow:hidden;padding:0;width:42px;height:42px;flex:none}
+.visitor{display:block;width:100%;height:100%;background:white url(images/portrait.jpg) 46% 9%/190% auto no-repeat;border-radius:50%}
+body.landing .reel{min-height:570px;container-type:size}
+.reel .grove{inset:auto;width:max(100cqw,177.68cqh);height:max(100cqh,56.28cqw);left:58%;top:50%;transform:translate(-58%,-50%);background-size:100% 100%}
+.cinema .shade{background:linear-gradient(90deg,#061b11ae,#0e24165e 38%,transparent 66%)}
+.reel .cinema .lightfield{opacity:0;transition:opacity .35s;background:radial-gradient(circle at var(--x,-200px) var(--y,-200px),#fffde0 1px,#ffdc6aba 6px,#ffdb6040 42px,transparent 170px);mix-blend-mode:screen;z-index:4}
+.cinema:hover .lightfield{opacity:1}
+.cinema .dust i{box-shadow:0 0 6px 2px #ffea85,0 0 16px 5px #ffbd467a;animation:flyHome 6s ease-in-out infinite alternate}
+@keyframes flyHome{0%{translate:-25px 12px;opacity:.25}40%{opacity:1;translate:0 -26px}100%{translate:38px 22px;opacity:.4}}
+.grove .caps{position:absolute;left:68%;top:36%;width:29%;height:34%;background:transparent;border:none;box-shadow:none}
+.caps:after{content:'';position:absolute;inset:-15%;background:radial-gradient(ellipse at 55% 42%,#fff8b584,transparent 38%),radial-gradient(ellipse at 28% 62%,#ffe878a8,transparent 36%);opacity:0;transition:.3s}
+.caps:is(:hover,:focus-visible):after{opacity:1}
+.invitation{position:absolute;left:7.5%;top:51%;transform:translateY(-50%);color:white;text-align:left;text-shadow:0 2px 16px #102712;max-width:51%;pointer-events:none}
+.invitation small,#story small{letter-spacing:.19em;font-weight:bold;color:#ffe6a2;font-size:clamp(13px,1.05vw,18px)}
+.invitation h1,.mailCopy h2,.entry h2,.openedMail h2{font-family:"Songti SC","STSong",serif;line-height:1.24;letter-spacing:.02em;margin:.48em 0;font-weight:700;color:inherit;font-style:normal}
+.invitation h1{font-size:min(4.5vw,8vh)}
+.invitation span,.entry span{color:#ffe39a}
+.invitation p,.mailCopy p,.entry p{font-size:clamp(16px,1.35vw,24px);line-height:1.9;margin:0 0 1.5em;letter-spacing:.035em}
+.invitation p{max-width:min(27em,43vw)}
+.invitation button{pointer-events:auto;text-shadow:none}
+#story,.fieldBook{display:block;position:relative;width:100%;overflow:hidden;padding:0;margin:0}
+#story{background:white;text-align:left;color:#29450f;padding:5vw 0 3vw 8vw}
+#story small{color:#786737}
+.mailCopy{position:relative;width:46%;z-index:1}
+.mailCopy h2{font-size:3.42vw}
+.sealed{display:block;width:74%;aspect-ratio:1.5;background:transparent url(images/mail.png) center/contain no-repeat;border:0;box-shadow:none;transition:.4s}
+.sealed:hover,.sealed:focus-visible{transform:translateY(-8px) rotate(-3deg);filter:brightness(1.045) drop-shadow(0 0 13px #ffdc69)}
+.bank{position:absolute;right:-4%;width:63%;aspect-ratio:1.5;bottom:3%;background:url(images/botanical/letter.png) center/contain no-repeat}
+.sprig{position:absolute;translate:-50% -100%;transform-origin:50% 100%;animation:breeze 3.4s ease-in-out infinite alternate;filter:drop-shadow(1px 3px 3px #3a2e1850)}
+.sprig svg{display:block;width:100%;transform-origin:bottom;transition:transform .85s cubic-bezier(.2,1.85,.3,1)}
+.sprig:hover svg,.sprig:active svg{transform:skewX(22deg) rotate(9deg)}
+@keyframes breeze{from{rotate:-4deg}to{rotate:5deg}}
+.bank .dew{position:absolute;left:42.5%;top:67.5%;translate:-50% -50%;width:4.8%;height:auto;aspect-ratio:1;min-width:22px;background:radial-gradient(circle at 30% 20%,white 6%,#87a94c 15%,#bfd975 57%,white 85%);border:1px solid white;box-shadow:inset 0 -4px 7px white,0 3px 4px #38431786;backdrop-filter:blur(4px);padding:0;border-radius:100%}
+.dew:after{content:'✦';position:absolute;right:2%;top:-29%;color:white;text-shadow:0 0 6px gold}
+.dew.fall{animation:dewFall 1.65s both}
+@keyframes dewFall{24%{transform:translate(68%,62%)}50%{transform:translate(97%,310%) scale(.8,1.4)}56%,78%{transform:translate(97%,350%) scale(2,.2);opacity:0}79%{transform:scale(0);opacity:0}}
+.fieldBook{aspect-ratio:1.6;color:white}
+.fieldBook .tear:first-child{top:-2px;transform:rotate(180deg)}
+.fieldBook .entry{position:absolute;inset:0 30% 25% 0;display:flex;align-items:center;justify-content:center;flex-direction:column;background:radial-gradient(ellipse 69% 70% at 51% 53%,#113c28 64%,transparent 88%);text-align:center;padding-top:5%}
+.entry strong{background:#ffea97;color:#283e19;padding:.3em 1.3em;rotate:-3deg;font-size:1.5vw;border-radius:40% 12%}
+.entry h2{font-size:5vw;border-bottom:3px solid #ffe696;border-radius:12%;padding-bottom:.15em}
+.entry p{font-size:1.65vw}
+.openedMail{padding:5vh 5vw;width:100vw;height:100dvh;max-width:none;max-height:none;background:transparent;border:none;perspective:1100px;overflow:auto;box-shadow:none}
+.openedMail[open]{display:grid;place-items:center}
+.openedMail::backdrop{background:#18381968;backdrop-filter:blur(9px)}
+.openedMail .sheet{position:relative;width:min(820px,87vw);padding:clamp(32px,5vw,70px) 8% 38px 13%;box-sizing:border-box;background:linear-gradient(113deg,transparent calc(var(--fold,67%) - 12%),#99652a19 var(--fold,67%),#ffffff9c calc(var(--fold,67%) + 4%),transparent calc(var(--fold,67%) + 18%)),#fff6e2;color:#493114;box-shadow:inset 0 0 42px #e9b967b5;clip-path:polygon(0 4%,9% 1%,22% 3%,36% 0,55% 3%,72% 1%,82% 2%,99% 0,98% 29%,100% 58%,98% 78%,100% 99%,81% 97%,70% 100%,54% 98%,36% 100%,12% 97%,0 100%,1% 67%,0 41%,2% 27%);animation:unseal .55s ease-out;transition:transform .25s;cursor:grab;text-align:left;font:600 clamp(16px,1.3vw,20px)/1.85 "Kaiti SC",serif;touch-action:pan-y}
+@keyframes unseal{from{opacity:0;transform:translate(-22%,38%) scale(.38) rotateX(55deg) rotate(-12deg)}}
+.openedMail h2{font-size:1.6em;color:#395416;border-bottom:2px solid #b1bf64;width:fit-content}
+.openedMail aside{justify-content:flex-end;font:inherit}
+.openedMail img{position:absolute;bottom:7%;left:1%;width:18%}
+.openedMail button{background:#608420;color:white;border-radius:40px;padding:.7em 2em;display:block;margin:1em auto}
+.openedMail .shut{position:absolute;right:4%;top:3%;padding:0;width:36px;height:36px;margin:0;font-size:24px}
+@media(max-width:750px){
+.invitation{left:6%;max-width:90%;top:48%}.invitation h1{font-size:8.3vw}.invitation p{max-width:83vw}.cinema .shade{background:#08261177}
+.reel .grove{left:78%;transform:translate(-78%,-50%)}
+#story{padding:9vw 6vw 46vw}.mailCopy{width:100%}.mailCopy h2{font-size:7vw}.bank{width:90%;bottom:0}.sealed{width:68%}
+.fieldBook{aspect-ratio:1.16;background-color:#133e28;background-position:center bottom}.fieldBook .entry{inset:0 0 24%;padding:6% 0 0;background:linear-gradient(#133e28 85%,transparent)}.entry h2{font-size:7vw}.entry strong,.entry p{font-size:3.4vw}.entry .begin{padding:9px 20px}
+.openedMail .sheet{padding:48px 8% 28px}.openedMail img{width:14%}.openedMail h2{font-size:1.25em}
+}
+@media(prefers-reduced-motion:reduce){.sprig,.openedMail .sheet,.cinema .dust i{animation:none}}
+.fieldBook .tear{z-index:2}
+.fieldBook .entry{background:radial-gradient(ellipse 49% 47% at 50% 51%,#103b27 76%,transparent 100%)}
+.openedMail .sheet img{top:auto;bottom:5%;transform:none}
+.openedMail .sheet:before{content:'✧';position:absolute;right:12%;top:7%;color:#b47a37;font-size:34px;border:3px dotted #cca670;box-shadow:inset 0 0 0 3px #fff5d6,inset 0 0 0 4px #cca670;line-height:1.45;text-align:center;width:50px;rotate:7deg}
+.openedMail .sheet:after{content:'❧';position:absolute;left:6%;top:6%;color:#73932a;font-size:52px;rotate:-36deg}
+.reel .tear,.fieldBook .tear{clip-path:inset(10% 0 0)}
+@media(max-width:750px){
+.openedMail .sheet:before,.openedMail .sheet:after{display:none}
+.fieldBook .entry{background:linear-gradient(#123d29 90%,transparent)}
+}
+.openedMail .sheet img{height:auto!important;max-height:none;object-fit:contain;inset:auto auto 6% 2%!important}
+.openedMail .sheet p{margin:1.1em 0}
+.bank .dew{min-height:0;line-height:1}
+@media(max-width:750px){
+.fieldBook{aspect-ratio:.825;background-position:center bottom}
+.fieldBook .entry{inset:0 0 44%;background:linear-gradient(#123d29 91%,transparent)}
+.fieldBook:before{content:'';position:absolute;inset:48% 32% 28% 0;background:linear-gradient(#123d29 85%,transparent)}
+.openedMail .sheet img{width:13%}
+}
+@media(min-width:751px){
+.fieldBook .entry{background:radial-gradient(ellipse 32% 17% at 58% 79%,#103b27 74%,transparent),radial-gradient(ellipse 54% 42% at 51% 37%,#103b27 76%,transparent),radial-gradient(ellipse 48% 42% at 50% 54%,#103b27 83%,transparent)}
+}
+.bank:before{content:'';position:absolute;left:42.5%;top:67.5%;width:6.5%;aspect-ratio:1;translate:-50% -50%;background:radial-gradient(#a7b73d 48%,transparent 72%)}
+.bank button.dew{height:auto!important;min-height:0!important;max-height:none;aspect-ratio:1;padding:0!important}

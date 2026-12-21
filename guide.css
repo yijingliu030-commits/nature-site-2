@@ -1,0 +1,93 @@
+body,body.catalog{font-size:clamp(16px,1.15vw,18px)}
+body header,body[class] header{font-size:15px;height:68px}
+body.landing header{position:absolute;inset:0 0 auto;z-index:80;background:linear-gradient(#0b211ac4,transparent);height:96px;padding-bottom:18px;box-shadow:none;backdrop-filter:none}
+body.landing header button,body.landing header nav button.on{background:none!important;color:white!important;text-shadow:0 1px 5px #091b11;box-shadow:none;border:0}
+body.landing header button:hover,body.landing header nav button.on{color:#fff0ac!important}
+body.landing header nav{margin:auto;background:none;box-shadow:none}
+body.landing header:before{content:"";width:16vw}
+body.landing .reel{height:100svh}
+body.landing main{padding-top:0;margin-top:0}
+body.landing .caption h1{font-size:clamp(56px,7vw,108px)}
+body.landing .caption p{font-size:18px}
+body.landing .caption em{display:none}
+body.landing .caption{padding-top:30px}
+body.landing .caption h1{margin-bottom:22px}
+html[lang=en] .caption h1{font-size:clamp(48px,6vw,96px);font-family:Cormorant,serif;letter-spacing:0}
+html[lang=en] .caption h1 span{display:block;font-style:italic}
+html[lang=en] button{letter-spacing:normal}
+body.workspace{background:#f6f7f1;overflow:hidden}
+body.workspace header{display:none}
+body.workspace main{display:block;padding:0;margin:0;max-width:none;width:100%;height:100dvh;min-height:0}
+#desk{display:grid;grid-template-columns:14% 60% 26%;height:100%;color:#203628;font:400 15px/1.65 "PingFang SC",system-ui,sans-serif;text-align:left}
+#desk *{letter-spacing:0;min-width:0}
+#desk button,#desk a{margin:0;font:500 14px/1.35 inherit;font-family:inherit;font-size:14px;font-weight:500;line-height:1.35;padding:9px 12px;min-height:36px;box-shadow:none;background:transparent;border:0;border-radius:9px;color:inherit;transform:none;white-space:normal;text-decoration:none}
+#desk button:hover,#desk a:hover,#desk .sel{background:#e5edd8;color:#294a28}
+#desk h3{margin:0;font:700 24px/1.2 var(--serif)}
+#desk .rail,#desk .folioPane{background:#fcfcf8;padding:30px 1.45vw;overflow:auto}
+.rail{border-right:1px solid #dddfd6;display:flex;flex-direction:column;gap:6px}
+#desk .rail h3{margin:0 0 38px 8px}
+#desk .rail button{display:flex;align-items:center;gap:14px;text-align:left;padding:14px;min-height:46px}
+#desk .rail svg,#desk .rack svg{width:18px;height:18px;flex:none}
+#desk .rail button:nth-of-type(6){border-top:1px solid #e0e4db;margin-top:18px}
+#desk .progress{margin-top:auto;background:#eff1e4;padding:15px;border-radius:13px;font-size:13px}
+#desk .progress img{display:block;width:100%;height:11vh;object-fit:contain}
+#desk progress{width:100%;height:7px;accent-color:#426641}
+#desk .bench{display:grid;grid-template-rows:auto auto minmax(0,1fr) auto auto;padding:25px 2.4vw 22px;background:radial-gradient(ellipse at center,#eef1e3,#f7f8f3 72%);height:100dvh}
+.bar,.samples,.parts,.modes,.tags{display:flex;align-items:center;gap:8px}
+#desk .bar h3{margin-right:auto;font-size:28px}
+#desk .bar button{border:1px solid #dee2d4;background:#fff}
+#desk .samples{margin:22px 0 8px;gap:1vw}
+#desk .samples button{flex:1;background:#ffffffb8;border:1px solid #e1e3da;padding:6px 3px;align-self:stretch;font-size:13px;box-shadow:0 3px 9px #38422208}
+#desk .samples img{display:block;margin:0 auto 5px;height:clamp(44px,7vh,82px);width:95%;object-fit:contain}
+#desk .samples .sel,#desk .samples button:hover{background:#e8efda;border-color:#8da573}
+#desk .surface{position:relative;min-height:0}
+#stage{position:absolute;inset:0 66px 0 48px;display:grid;place-items:center;user-select:none;touch-action:none;overflow:hidden;cursor:grab;-webkit-touch-callout:none}
+#stage:active{cursor:grabbing}
+#sheet{position:absolute;overflow:hidden;filter:drop-shadow(1px 8px 9px #223b1d19)}
+#sheet img{position:absolute;left:0;width:100%;height:auto;max-height:none;max-width:none;border-radius:0}
+#stage canvas.model{width:100%;height:100%;position:absolute;object-fit:contain;touch-action:none;background:none}
+#glass{position:absolute;pointer-events:none;transform:translate(-50%,-50%);height:170px;width:170px;border:3px solid white;border-radius:50%;background:#f8f9ef no-repeat;box-shadow:0 0 0 1px #798e63,0 5px 30px #22382033}
+#desk .rack,#desk .modes{position:absolute;display:grid;gap:5px;top:50%;transform:translateY(-50%);background:#fffffff0;box-shadow:0 4px 20px #40512a0c;border:1px solid #e6e7dc;border-radius:24px;padding:5px}
+#desk .rack button{display:grid;place-items:center;font-size:18px;padding:0;border-radius:50%;width:36px}
+#desk .rack button:last-child{font-size:15px}
+#desk .rack .sel{background:#345438;color:white}
+#desk .modes{right:0;top:32%;border-radius:12px}
+#desk .modes button{font-size:13px;padding:7px}
+#desk .legendText,#desk .parts{justify-content:center;text-align:center;font-size:13px;color:#536448;margin-top:10px}
+#desk .parts{flex-wrap:wrap}
+#desk .folioPane{border-left:1px solid #dfe2d7;background:#fff;padding:34px 2vw 220px}
+#desk .folioPane h2{font:700 clamp(26px,2.3vw,38px)/1.28 var(--serif);margin:12px 0 2px;color:inherit}
+#desk .folioPane em{font:italic 20px Cormorant,serif;color:#677357}
+#desk .tags span{background:#edf2e5;color:#46613a;padding:3px 9px;border-radius:6px;font-size:13px;margin:14px 0 4px}
+#desk p{font:inherit;font-size:16px;line-height:1.85;margin:14px auto 20px;color:inherit}
+#desk details{border:0;border-top:1px solid #e6e6dd;margin:0;padding:0 0 8px;background:none}
+#desk summary{list-style:none;background:none;padding:14px 0 8px;font-size:16px;font-weight:600;color:inherit;cursor:pointer}
+#desk summary:after{content:'＋';float:right;font-weight:400}#desk details[open] summary:after{content:'−'}
+#desk .datum{display:flex;align-items:baseline;gap:13px;padding:4px 0;font-size:14px}
+#desk .datum span{flex:0 0 30%;color:#75816d}
+#desk .datum b{font-weight:500}
+#desk .datum i{font:italic 17px Georgia;color:#788d52}
+#desk .match{display:flex;align-items:center;width:100%;background:#eff2e7;margin:16px 0;gap:10px;text-align:left}
+#desk .match img{width:58px;height:58px;object-fit:contain}
+#desk .refs{margin-bottom:16px}
+#desk .refs button{font-size:13px;border:1px solid #dde3d2;padding:6px 10px;margin:2px}
+@media(max-width:1050px){#desk{grid-template-columns:13% 55% 32%}#desk .rail{padding:20px 4px}#desk .rail h3{font-size:18px}#desk .rail button{padding:6px;justify-content:center;gap:4px;font-size:13px}#desk .rail svg{display:none}#desk .bench{padding:15px 10px}#desk .samples{gap:3px}#desk .samples button{font-size:12px}#desk .parts{gap:0}#desk .parts button{padding:6px}#desk .modes{top:12%;display:flex;transform:none;top:0}#stage{inset:44px 0 0 39px}body.landing header:before{display:none}body header,body[class] header{padding:0 2vw}body header button,body header nav button{font-size:14px!important;padding:6px!important}}
+#desk details{color:#25382a;border-radius:0;line-height:1.7}
+#desk .datum{justify-content:flex-start}
+#desk .datum span{font-size:13px}
+#desk .rail{padding-bottom:min(24vh,235px)}
+#desk .progress{margin-top:22px}
+@media(max-height:860px){#desk .progress img{display:none}#desk .rail{gap:3px}#desk .rail h3{margin-bottom:10px}}
+#desk .folioPane{padding-bottom:48px}
+#desk .rail button{flex-shrink:0}
+@media(max-height:690px){#desk .progress{display:none}}
+html[lang=en] #desk .samples button{overflow-wrap:anywhere}
+html[lang=en] #desk .rack button:last-child{font-size:12px}
+@media(max-width:930px){html[lang=en] header nav{gap:1px}html[lang=en] body header button,html[lang=en] body header nav button{font-size:12px!important;padding:4px!important}}
+#desk .folioPane .partRefs{border-bottom:1px solid #dfe6d8;padding-bottom:12px;margin-bottom:12px}
+#desk .folioPane .partRefs button.sel{color:#fff;background:#345632}
+
+/* Borderless atlas photographs and high-density specimen previews */
+html body #desk #sheet,html body #desk #sheet img{border:0;border-radius:0;box-shadow:none;filter:none}
+html body #desk .samples button img{height:clamp(60px,9vh,90px);object-fit:contain}
+@media(max-width:900px){html body #desk .samples button img{height:clamp(50px,8.5vh,68px)}}

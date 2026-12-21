@@ -1,0 +1,291 @@
+html body,body :is(button,input,textarea,select,small,p,span,article,aside,summary,strong,b,h1,h2,h3,h4,div,em,a,label,footer,section){font-family:var(--serif,"Songti SC",serif)!important}
+body:not(.workspace) header{box-shadow:none!important;backdrop-filter:none!important;background:transparent!important;border:0!important;z-index:80}
+body:not(.workspace,.landing,.scene,.soil,.dark,.underground,.laboratory,.understory) header{background:linear-gradient(180deg,#e6eddf,transparent)!important}
+html body header button,html body header nav button.on,html body .circle,html body button.seedcard,html body button.tile:has(img),#desk .rail button,#desk .samples button{background:transparent!important;border:0!important;box-shadow:none!important;transition:scale .23s;transform:none!important;filter:none!important}
+body header button:hover,body header button:active,#desk .rail button:hover,#desk .samples button:hover{scale:1.09}
+html body header nav button.on,#desk .rail .sel,#desk .samples .sel{color:#446321!important;text-decoration:underline;text-underline-offset:.5em}
+html body header nav button:after{display:none!important}
+html body:is(.landing,.scene,.soil,.underground,.laboratory,.dark) header button{color:white!important;text-shadow:0 1px 6px #091e11}
+html body:is(.landing,.scene,.soil,.underground,.laboratory,.dark) header nav button.on{color:#ffe492!important}
+body header .avatar{width:41px;height:41px;min-height:0;padding:0;overflow:hidden;border-radius:50%}
+body header .row{gap:10px}
+body header .row button:not(.avatar){padding:.4em;font-size:15px}
+body header .soundToggle,#desk .bar .soundToggle{font-size:13px!important;white-space:nowrap;padding:5px!important}
+html button:focus{outline:none!important}
+html button:focus-visible{outline:2px dashed #bf8e32!important;outline-offset:3px}
+body .invitation{top:46%}
+body .invitation p{font-size:clamp(15px,1.15vw,19px);line-height:1.78;font-weight:500}
+.fieldBook{background:url(images/journal.png) center/cover;aspect-ratio:1.78}
+.fieldBook:before{display:none}
+.fieldBook .entry{background:none;inset:0 39% 16% 0;color:white;text-shadow:0 2px 10px #132711}
+.entry h2{font-size:4.35vw;border:0}.entry p{font-size:1.36vw}.entry strong{text-shadow:none}
+.leafWind{display:block;position:absolute;transform-origin:bottom center;mask-image:radial-gradient(ellipse,black 45%,transparent 73%);animation:swayLeaf 3.2s ease-in-out infinite alternate;transition:transform .8s cubic-bezier(.24,1.65,.4,1)}
+.leafWind:hover{transform:skewX(4deg) rotate(2deg)}
+@keyframes swayLeaf{from{rotate:-.65deg}to{rotate:.95deg}}
+.grove .caps,.bank .dew{z-index:2}
+body[data-page="2"] main :is(.seedcard,h2){color:white!important;text-shadow:0 2px 12px #081a0b,0 0 30px #0a2208}
+body[data-page="2"] main .folio,body[data-page="2"] main .seedcard{color:#ffe496!important}
+body[data-page="2"] main>.row{margin-top:1vh}
+.seedcard img,.circle img{transition:scale .3s;filter:drop-shadow(0 6px 10px #121f1255)}
+html body :is(.circle,.seedcard):hover img{scale:1.075}
+html body .scopegrid .circle{aspect-ratio:auto;height:auto;min-height:0}
+html body .scopegrid .circle span{bottom:-3.6em}
+.study .scopegrid{padding-bottom:4em}
+dialog.lensBox{width:min(1050px,94vw);padding:clamp(12px,2vw,28px);background:#20472eda;color:#fffce0;backdrop-filter:blur(22px);border-radius:27px;border:1px solid #cce5a780;overflow:auto;max-height:96dvh}
+.lensBox::backdrop{background:linear-gradient(#09231799,#071c15c9),image-set(url(images/botanical/grove.png) 1x,url(images/hd/grove.png) 2x) center/cover}
+.lensBox>div:first-child{display:flex;align-items:center;gap:10px}
+.lensBox strong{margin-right:auto;color:#264321;background:#ffea9c;border-radius:8px 22px 10px 18px;padding:.26em 1em;font-size:22px}
+.lensBox button{padding:.4em 1em;min-height:38px;box-shadow:none!important}
+dialog.lensBox .plate{width:100%;height:min(62dvh,57vw);border-radius:26px!important;background:#10231991;border:1px solid #bbdc88;margin:14px auto;cursor:grab}
+.lensBox .specimen{width:100%;height:100%;position:relative;display:grid;place-items:center}
+.lensBox .specimen img{position:absolute;inset:0;object-fit:contain}
+.lensBox .rootTip{position:absolute;left:26%;top:43%;color:white;padding:.15em .65em;background:#163a26cc;border:1px solid white;border-radius:22px;font-size:14px}
+.lensBox .rootTip:after{content:'';position:absolute;top:100%;left:25%;height:3vh;border-left:1px solid white;rotate:22deg}
+.lensBox .insight{position:relative;margin-left:7%;border-radius:28px;background:#fff9dc;color:#273f1f;padding:.65em 1em;font-weight:bold}
+.lensBox .insight img{position:absolute;right:100%;bottom:-5px;width:9%;height:auto}
+#desk #stage canvas:not(.model){width:min(100%,55vh);height:auto;max-height:100%;aspect-ratio:1;object-fit:contain;touch-action:none;background:radial-gradient(ellipse,#94a883,#edf0e4 68%,transparent 74%)}
+#desk .samples button{touch-action:manipulation;-webkit-touch-callout:none;user-select:none}
+#desk .folioPane .stages{display:flex;align-items:center;gap:2%;margin:1em 0}
+#desk .folioPane .stages img{width:31%;height:88px;object-fit:contain}
+#desk .bar{flex-wrap:wrap}
+body.laboratory{background:linear-gradient(#09271988,#103523aa),image-set(url(images/botanical/grove.png) 1x,url(images/hd/grove.png) 2x) center/cover fixed}
+body.laboratory .studio{--tool:clamp(290px,24vw,380px);min-height:510px;height:calc(100svh - 95px);margin:6px auto}
+body.laboratory .studio .tools{font-size:14px;padding:12px;gap:8px;align-content:safe center}
+.studio .tools h2{font-size:24px;margin:0}
+.studio .tools .row{flex-wrap:nowrap;gap:4px}
+body .studio .tools button{font-size:14px;min-height:34px;padding:5px 9px;white-space:nowrap}
+body .studio .tools button[onclick^=weather]{font-size:13px;padding:4px 6px}
+.studio .tools small{font-size:13px;line-height:1.45}
+.studio .tools progress{display:block;margin:7px auto}
+body .studio .nursery{left:calc((100% - var(--tool))/2);height:76%;bottom:7%;width:36%;transform-origin:center bottom;background:radial-gradient(ellipse 48% 6% at 50% 93%,#291907a8,transparent)}
+body .studio .nursery img{height:calc(100% * var(--growth))!important;animation:seedBreath 4s ease-in-out infinite alternate}
+@keyframes seedBreath{from{rotate:-1.4deg}to{rotate:1.5deg}}
+.studio #effect{transition:background .9s}
+.studio[data-weather="1"] #effect{background:radial-gradient(ellipse at 22% 0,#fff2a277,transparent 62%)}
+.studio[data-weather="2"] #effect{background:#23406340}
+.studio[data-weather="3"] #effect{background:#172e5399}
+.underground .flow{width:min(82vw,1000px);overflow:visible}
+.underground .flow circle{filter:drop-shadow(0 0 7px currentColor)}
+.underground .note{animation:lessonEnter .65s ease-out}
+@keyframes lessonEnter{from{opacity:0;translate:0 9px}}
+@media(max-width:1100px){
+body header nav{gap:1.6vw}body header .row{gap:3px}
+body:not(.workspace) header{height:auto;min-height:68px;padding:10px 2%}
+body header button,body header .row button:not(.avatar){font-size:14px}
+}
+@media(max-width:750px){
+body .invitation{top:49%}
+body header nav{width:100%;justify-content:space-around;gap:0}
+body header nav button{font-size:13px!important;padding:0!important}
+body header .row{gap:5px}
+.fieldBook{aspect-ratio:.87;background-position:80% center}
+.fieldBook .entry{inset:0 0 44%;background:linear-gradient(#092815db,transparent);padding:5% 0}
+.entry p{font-size:3.3vw}.entry h2{font-size:7vw}
+.lensBox strong{font-size:13px;padding:.3em}
+.lensBox button{padding:5px;font-size:13px}.lensBox>div:first-child{gap:5px}
+body.laboratory .studio{display:flex;flex-direction:column;justify-content:flex-start;padding-top:53vh;height:auto;background-position:center top}
+body.laboratory .studio .tools{position:relative;width:100%;height:auto}
+body .studio .nursery{top:6vh;height:45vh;width:64%;left:50%}
+body .studio video,body .studio #effect{width:100%;height:53vh}
+body .studio .signal{font-size:11px;max-width:86%}
+}
+@media(prefers-reduced-motion:reduce){.leafWind,.studio .nursery img,.underground .note{animation:none!important}}
+.lensBox button:not(.cta){color:#254026!important;background:#fffbe5!important}
+.lensBox button.cta{color:white;background:#466836}
+.chart path{animation:none;stroke-dasharray:none}
+#desk .folioPane button.cta{display:block;color:white;background:#395731;border-radius:25px;padding:.7em 1em;width:100%;margin:.75em 0}
+#desk .rack button{white-space:nowrap}
+body[data-page="2"] main .folio{color:#ffedb8!important;text-shadow:1px 1px 5px #092915}
+body[data-page="2"] .seedcard{font-size:clamp(18px,1.6vw,25px);touch-action:manipulation;-webkit-touch-callout:none}
+body.soil.underground header{background:linear-gradient(#071b1799,transparent)!important}
+@media(max-width:700px){
+body[data-page="2"] main>.row{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+body[data-page="2"] button.seedcard{font-size:15px;padding:0}
+body[data-page="2"] .seedcard img{width:26vw;height:18vh}
+body #desk .bar button{padding:4px;font-size:12px}
+}
+@media(max-width:750px){
+body.workspace{overflow:auto}
+body.workspace main{height:auto}
+body.workspace #desk{display:block;height:auto;width:100%}
+#desk .rail{flex-direction:row;overflow-x:auto;gap:6px;padding:3px 8px;background:#edf2e4}
+#desk .rail button:nth-of-type(6){margin:0}
+#desk .rail h3,#desk .progress{display:none}
+#desk .bench{height:max(610px,83svh);padding:10px}
+#desk .bar h3{font-size:19px}
+#desk .samples{display:grid;grid-template-columns:repeat(3,1fr);margin:8px 0}
+#desk .samples img{height:42px}
+#desk .samples button{padding:4px}
+#desk .folioPane{padding:20px 6vw 100px}
+#desk .parts{justify-content:center;flex-wrap:wrap}
+#desk .legendText{font-size:12px}
+#desk #stage canvas:not(.model){width:100%;height:100%}
+.study .scopegrid{width:90vw;margin:auto;gap:3em}
+.study .scopegrid article{width:100%;min-width:0}
+}
+body.catalog .sample,body.catalog .sample:hover{background:transparent!important;box-shadow:none!important;border:0!important}
+body.understory header{position:absolute;inset:0 0 auto;background:linear-gradient(#081b15ca,transparent)!important}
+body.understory header button,body.understory header nav button.on{color:#fffbe0!important}
+body.understory .soilTrip{height:100svh}
+body.understory .soilTrip article{top:max(120px,20%)}
+body.understory .soilTrip .keys{bottom:3%}
+body[data-page="76"] #stage canvas{cursor:grab}
+
+/* A single opening scene, with mail and journal as separate views */
+body.landing :is(#story,.fieldBook,.reel,footer)[hidden],body.insideForest header{display:none!important}
+body.landing .reel{height:100svh;min-height:490px}
+body.landing .invitation{top:max(19svh,92px);transform:none}
+body.landing .invitation p{max-width:100%;font-size:clamp(14px,min(1.21vw,2.4vh),19px)}
+body.landing .invitation h1{font-size:min(4.45vw,7.65vh)}
+body.landing .cinema .dust i:nth-child(3n){animation-duration:9s;scale:.58}
+body.landing .cinema .dust i:nth-child(5n){animation-duration:4.8s;scale:1.35}
+body.landing .dust{transform-origin:62% 45%}
+.backHome{position:absolute;top:16px;left:4vw;z-index:5;background:#fffbeaeb;color:#24412c}
+body.insideForest #story{padding-top:max(76px,9svh);min-height:100svh}
+#story .sealed{filter:saturate(.9);box-shadow:none!important;width:min(72%,56svh)}
+body .fieldBook{background:none;isolation:isolate;min-height:94svh}
+.fieldBook:after{content:'';position:absolute;inset:0;z-index:-1;background:url(images/journal.png) center/cover;filter:saturate(.64) brightness(.91)}
+body.insideForest footer{padding:8px;margin:0;min-height:0}
+dialog.openedMail .sheet{clip-path:none;border-radius:8px;background:linear-gradient(105deg,#fff1cc,#fffaf0 55%,#f7e9c8);outline:1px solid #b4965466;outline-offset:-13px;box-shadow:0 16px 70px #13271942,inset 0 0 40px #ad782520}
+dialog.openedMail .sheet:before{content:'';background:url(images/sprout.png) center/78% no-repeat;top:8%;right:11%}
+dialog.openedMail .sheet:after{content:'';width:13%;height:18%;background:url(images/field/0.png) center/contain no-repeat;rotate:-24deg}
+dialog.openedMail .shut{width:38px;height:38px;min-height:0;padding:0;line-height:1}
+body:is([data-page="65"],[data-page="66"],[data-page="67"]) main{min-height:calc(100svh - 168px);gap:12px;padding:12px 3vw;flex-wrap:nowrap}
+body:is([data-page="65"],[data-page="66"],[data-page="67"]) main :is(.note,.panel){padding:12px 20px;gap:6px;border-radius:20px}
+body:is([data-page="65"],[data-page="66"],[data-page="67"]) main h2{margin:0;font-size:clamp(26px,5.4svh,42px)}
+body:is([data-page="65"],[data-page="66"],[data-page="67"]) main svg.chart{width:min(73vw,48svh,365px);height:auto}
+body:is([data-page="65"],[data-page="66"],[data-page="67"]) output:not(:empty){position:static;transform:none;display:block;width:fit-content;margin:10px auto;animation:none;max-width:80vw;padding:10px 20px}
+body.passport{background:linear-gradient(#10251680,#142d1b70),image-set(url(images/botanical/grove.png) 1x,url(images/hd/grove.png) 2x) center/cover fixed}
+html body.passport header button{color:white!important;text-shadow:0 1px 6px #091e11}
+body.passport main .panel{width:min(850px,92vw);padding:clamp(16px,3vh,36px) 4%;background:#fffdf2f7;border-radius:16px;gap:12px;text-align:left;justify-items:start}
+.passport .panel h2{font-size:30px;margin:0}
+.passport .panel hr{border:0;border-top:1px solid #b7bda7;margin:4px 0}
+.passport .panel .row{gap:8px;justify-content:start}
+.passport .panel .row button,.passport .panel input{font-size:14px;min-height:36px;padding:7px 12px;border-radius:7px}
+.passport .panel>.cta{justify-self:end}
+@media(max-width:760px){
+ body.landing .invitation{top:max(24svh,145px)}
+ body.landing .invitation h1{font-size:8vw}
+ body.landing .invitation p{font-size:clamp(12px,3.45vw,16px)}
+ .fieldBook:after{background-position:80% center}
+}
+.photoTag{position:absolute;translate:-50% -50%;white-space:nowrap;background:#fdfbf0;color:#173925;padding:.18em .45em;font-size:var(--tag);line-height:1.12;pointer-events:none;border-radius:.22em}
+#glass .magnified{position:absolute;transform-origin:0 0}
+#glass .magnified img{position:absolute;width:100%;height:auto;left:0;max-height:none}
+#desk .refs .sel{background:#e5edd9;color:#304b23}
+.seedcard img,.samples img,.stages img,#sheet img{-webkit-touch-callout:none;user-select:none}
+body.soil.rootLesson{background:#13281b}
+body.rootLesson main{position:relative;isolation:isolate;height:calc(100svh - 68px);min-height:430px;justify-content:flex-end;flex-wrap:nowrap;padding:0 2% 2vh;overflow:hidden}
+.rootMap{position:absolute;inset:0;width:100%;height:100%;z-index:-1;background:linear-gradient(#15251921,#101b15a6),url(images/fast/earth.webp) center/cover}
+.rootMap path,.rootMap text{filter:drop-shadow(0 0 2px #583919)}
+.growing{stroke-dasharray:1;animation:extend 4s infinite}
+@keyframes extend{0%{stroke-dashoffset:1}80%,100%{stroke-dashoffset:0}}
+body.rootLesson main .note{position:absolute;right:4%;top:2%;max-width:36%;text-align:left;gap:6px;padding:14px 20px;font-size:clamp(14px,1.16vw,18px)}
+body.rootLesson .note h2{font-size:clamp(24px,2.4vw,36px);margin:0}
+body.rootLesson main .keys{padding:6px 18px;font-size:14px;gap:12px}
+body.rootLesson main .keys span:nth-child(2){color:#abffcb}
+body.rootLesson main .keys span:nth-child(3){color:#62dcff}
+body.rootLesson main .keys small{display:block;font-size:12px}
+body.rootLesson main .row button{padding:7px 18px;font-size:16px;min-height:40px}
+@media(max-aspect-ratio:3/2){
+ body.rootLesson main .note{top:0;right:auto;max-width:88%;text-align:center}
+ body.rootLesson .rootMap{top:50%;height:auto;aspect-ratio:2;translate:0 -50%}
+}
+dialog.openedMail .sheet:before{width:48px;height:48px}
+html body.passport:not(.workspace,.landing,.scene,.soil,.dark,.underground,.laboratory,.understory) header{background:linear-gradient(#092319a8,transparent)!important}
+body.passport main .panel{background:linear-gradient(90deg,#fffdf5 52%,#fffdf5bb),url(images/botanical/letter.png) right top/45% auto no-repeat,#fffdf5}
+body.passport .panel .row:nth-last-of-type(-n+2){display:grid;grid-template-columns:repeat(6,minmax(0,1fr));width:100%}
+@media(max-width:900px){body.passport .panel .row:nth-last-of-type(-n+2){grid-template-columns:repeat(3,minmax(0,1fr))}}
+#sheet .photoTag,#glass .photoTag{text-align:center;border-radius:1px;box-sizing:border-box;font-weight:600}
+#desk .refs button.sel{background:#dce9c9}
+
+.portrait{display:inline-block;vertical-align:middle;width:42px;height:42px;border-radius:50%;background:white url(images/faces.png) 0 0/200% 200%}
+.portrait.p1{background-position:100% 0}.portrait.p2{background-position:0 100%}.portrait.p3{background-position:100% 100%}
+header .portrait{display:block;width:100%;height:100%}
+.passport h2 .portrait{width:56px;height:56px}
+body.passport main .panel{gap:clamp(6px,1.6vh,16px);padding:3vh 4vw}
+.passport .panel button:has(.portrait){padding:3px 6px}
+.rollEdge{position:absolute;z-index:9;left:0;width:100%;height:8%;border-radius:50px;background:linear-gradient(#c69a59,#fff8dc 29%,#f9e3ad 60%,#ac793b);box-shadow:0 9px 12px #4a2d1950}
+.mapview.entering{transition:transform 1.15s,opacity 1.15s;opacity:.55}
+body.understory .soilTrip .keys{width:fit-content;max-width:90%;left:50%;translate:-50% 0;padding:6px 15px;border-radius:20px;font-size:14px}
+.soilTrip>svg{display:none}
+body.rootLesson header{position:absolute!important;top:0;width:100%;background:linear-gradient(#12251099,transparent)!important;border:none!important}
+body.rootLesson main{height:100svh}
+body.rootLesson main .note{top:clamp(78px,12vh,120px)}
+.waterDrop{display:inline-block;width:.68em;height:.68em;rotate:45deg;border-radius:0 60% 60%;background:radial-gradient(at 30% 45%,white,#53cffa 40%,#207fac)}
+body:is([data-page="2"],[data-page="45"],[data-page="46"],[data-page="47"],[data-page="48"],[data-page="49"],.cardPage,.treePage){background:linear-gradient(white 56%,transparent 100%),image-set(url(images/botanical/grove.png) 1x,url(images/hd/grove.png) 2x) bottom/cover fixed!important;color:#273e24!important;text-shadow:none!important}
+html body:is([data-page="2"],[data-page="45"],[data-page="46"],[data-page="47"],[data-page="48"],[data-page="49"],.cardPage,.treePage) :is(header,header button,.seedcard,h2,.folio){color:#294127!important;background:transparent!important;text-shadow:none!important}
+body[data-page="2"] .seedcard img{filter:drop-shadow(0 8px 10px #65441d26)}
+body[data-page="2"] .seedcard{background:#ffffffc9!important;border-radius:18px!important;padding:18px}
+body.soil:has(.play) .note{background:transparent;box-shadow:none}
+#desk .folioPane .stages>div{width:32%;text-align:center;font-size:14px}
+#desk .folioPane .stages>div img{width:100%;display:block;margin-bottom:6px}
+#desk .refs{display:flex;gap:6px;flex-wrap:wrap}
+#desk .refs button{white-space:nowrap;padding:5px 10px;border-radius:9px}
+dialog.lensBox{width:fit-content;max-width:96vw;padding:16px}
+dialog.lensBox .plate{width:min(87vw,calc(56dvh * var(--ratio,1.3)));height:auto;aspect-ratio:var(--ratio,1.3);touch-action:none;overflow:hidden;position:relative;border-radius:14px!important}
+.lensBox .specimen img{width:100%;height:100%;max-height:none;max-width:none}
+.lensBox .insight{width:0;min-width:90%;font-size:14px}
+.glassBtn{margin-right:auto}
+.glassBtn:before{content:'';display:inline-block;width:13px;height:13px;border-radius:50%;border:2px solid currentColor;margin-right:10px;box-shadow:6px 6px 0 -6px currentColor}
+dialog.lensBox button.glassBtn[aria-pressed=true]{background:#ffde84!important}
+.glassDisk{width:min(166px,32vw);aspect-ratio:1;position:absolute;translate:-50% -50%;border:4px solid white;box-shadow:0 0 0 1px #65824d,0 6px 24px #14261155;border-radius:50%;pointer-events:none;background:#182912 no-repeat}
+@media(prefers-reduced-motion:no-preference){
+.hypha{stroke-dasharray:1;animation:threadGrow 6s ease-in-out infinite}
+.sheath{animation:sheathGrow 6s ease-in-out infinite}
+@keyframes threadGrow{0%{stroke-dashoffset:1}65%,95%{stroke-dashoffset:0}100%{opacity:0;stroke-dashoffset:0}}
+@keyframes sheathGrow{0%{stroke-opacity:.15}45%,95%{stroke-opacity:1}100%{stroke-opacity:.15}}
+}
+.cardPage main,.treePage main{display:flex;align-items:center;justify-content:center;gap:2vh;padding:3vh 6vw}
+.cardPage main{flex-direction:column}
+.cardPage main section,.treePage main{flex-direction:row;display:flex;gap:3vw}
+.cardPage main a,.treePage main a{display:grid;gap:9px;place-items:center;text-decoration:none;color:#284020;background:#fffefa;padding:12px 20px;border-radius:15px;box-shadow:0 5px 20px #25442a19}
+.cardPage main a:hover,.treePage main a:hover{outline:2px solid #698654}
+.cardPage main img{height:37vh;max-width:22vw;object-fit:contain}
+.treePage main a img{width:min(49vw,74vh)}
+.treePage article{max-width:34vw;text-align:left}
+.treePage article p{margin:2em 0;line-height:2}
+.treePage article .row{justify-content:start}
+@media(min-width:901px){
+body.study main,body.camp main{padding:1.5vh 5vw;gap:1.4vh;min-height:0}
+body:is(.study,.camp) main h2{font-size:clamp(28px,5.4vh,56px);margin:0}
+.study #scopeBody{display:grid;gap:1.5vh;justify-items:center}
+body.study .scopegrid{margin:0 auto;padding:0 0 5vh;gap:3vw;align-items:center}
+body.study .scopegrid article{padding:1vh 0;gap:1.5vh;line-height:1.7;font-size:clamp(14px,2.15vh,18px)}
+body.study .scopegrid .chart{height:22vh;width:100%}
+html body.study .scopegrid .circle img{height:39vh;width:100%;object-fit:contain}
+html body.study .scopegrid .circle span{bottom:-4vh;font-size:14px;padding:3px 10px}
+body.study main button:not(.circle),body.camp main .row button{min-height:34px;padding:6px 17px;font-size:15px}
+body.camp .trail{margin:2vh auto;gap:1.6vw}
+body.camp .ticket img{height:23vh;width:100%}
+body.camp .ticket{padding:2vh 1vw;gap:1vh}
+}
+@media(max-width:900px){.treePage main{flex-direction:column}.treePage article{max-width:92vw}.treePage main a img{width:80vw}.cardPage main section{flex-wrap:wrap;justify-content:center}.cardPage main img{height:auto;max-width:28vw}}
+.hypha{animation-fill-mode:both}
+html body:is([data-page="2"],[data-page="45"],[data-page="46"],[data-page="47"],[data-page="48"],[data-page="49"]) header nav button.on,html body.study header .book,html body.camp header .book{color:#48612c!important;text-shadow:none}
+html body.passport header nav button.on{color:#ffeaaf!important}
+html body[data-page="2"] main button.seedcard{background:#fffef5cf!important;border-radius:18px!important;box-shadow:0 12px 30px #31441b17!important}
+body.understory main{padding:0!important;margin:0;min-height:0}
+body.understory .soilTrip{min-height:0}
+@media(min-width:901px){
+html body.catalog main{padding:1.5vh 0;gap:1vh;min-height:0}
+body.catalog main h2{margin:0;font-size:5vh}
+body.catalog .belt{height:40vh}
+body.catalog .belt .sample{max-height:39vh}
+body.catalog .belt .spec{max-height:32vh}
+}
+@media(min-width:901px){
+html body.catalog .belt{height:34vh;margin:0}
+html body.catalog .sample{height:33vh}
+html body.catalog .sample .spec{max-height:27vh}
+html body.catalog main .row button{padding:5px 16px;min-height:34px}
+html body.catalog main #caption{margin:0}
+html body.catalog main #which{font-size:23px;line-height:1.3}
+html body.catalog header .book{color:#263c23!important}
+}
+@media(max-width:700px){
+body[data-page="2"] main button.seedcard{padding:7px!important;font-size:14px;max-width:30vw}
+body[data-page="2"] main .row{gap:4px}
+dialog.lensBox{padding:10px}
+.lensBox .insight{font-size:13px}
+}

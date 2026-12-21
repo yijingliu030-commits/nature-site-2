@@ -1,0 +1,6 @@
+@keyframes bui-composer-loader-dash{from{stroke-dashoffset:0}to{stroke-dashoffset:-100}}
+.buiForest,.buiForest .absolute{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.buiForest .relative{position:relative;height:100%}
+:is(#form,.findBox):has(.buiForest){position:relative;background:white;border:1px solid #cadacd;display:flex;align-items:center;gap:5px;border-radius:24px;padding:5px;min-height:46px}
+:is(#form,.findBox) input:is(#query,#finder){outline:0!important;border:0!important;background:transparent!important;box-shadow:none;flex:1;min-width:0;padding:0 12px;font:15px system-ui}
+#form #send{height:36px;padding:0 17px;border-radius:20px}

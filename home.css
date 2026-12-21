@@ -82,3 +82,21 @@ body.landing .reel{min-height:570px;container-type:size}
 }
 .bank:before{content:'';position:absolute;left:42.5%;top:67.5%;width:6.5%;aspect-ratio:1;translate:-50% -50%;background:radial-gradient(#a7b73d 48%,transparent 72%)}
 .bank button.dew{height:auto!important;min-height:0!important;max-height:none;aspect-ratio:1;padding:0!important}
+
+/* smooth-mobile-hero */
+@media (hover: none), (pointer: coarse) {
+  .reel .cinema .lightfield,
+  .cinema:hover .lightfield {
+    display: none !important;
+    opacity: 0 !important;
+  }
+}
+@media (max-width: 750px) {
+  .cinema .dust i:nth-child(n+45) {
+    display: none;
+  }
+  .cinema .dust i {
+    box-shadow: 0 0 4px #ffea85aa;
+    will-change: transform, opacity;
+  }
+}

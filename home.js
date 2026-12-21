@@ -20,9 +20,17 @@ function lightScene(){
  <p>${L('跟随森森的研究手记，记录旅途中的发现，<br>把森林里植物与真菌的奇妙故事收集起来吧！','Collect your discoveries with SenSen and record the stories of plants and fungi.')}</p>${b(L('我的研究手记　›','My field notes　›'),68,'begin')}</div></section><footer>${credit}</footer>`
  const stage=$('.cinema')
  for(const el of document.querySelectorAll('#story,.fieldBook,footer'))el.hidden=true
+ let raf=0,lx=0,ly=0
  stage.onpointermove=e=>{
- const r=stage.getBoundingClientRect()
- stage.style.setProperty('--x',e.clientX-r.left+'px');stage.style.setProperty('--y',e.clientY-r.top+'px')
+ if(e.pointerType==='touch')return
+ lx=e.clientX;ly=e.clientY
+ if(raf)return
+ raf=requestAnimationFrame(()=>{
+  raf=0
+  const r=stage.getBoundingClientRect()
+  stage.style.setProperty('--x',(lx-r.left)+'px')
+  stage.style.setProperty('--y',(ly-r.top)+'px')
+ })
  }
  $('.dew').onclick=e=>{
  const el=e.currentTarget

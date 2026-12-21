@@ -420,7 +420,7 @@ html body main,html body main:is(.workspace,.landing),html body #desk,html body 
  box-shadow:inset 0 1px 2px white,inset 0 -15px 24px #9d5a1f35,0 2px 0 #c29659,0 5px 10px #42200866;
  outline:1px solid #a3773659;outline-offset:-8px
 }
-.mailInsert:after{content:'❧';color:#61763d;text-shadow:0 1px #fff8d6;font:clamp(24px,3vw,52px) serif;position:absolute;inset:15% 0}
+.mailInsert:after{content:none;color:#61763d;text-shadow:0 1px #fff8d6;font:clamp(24px,3vw,52px) serif;position:absolute;inset:15% 0}
 .opening .mailPocket{
  z-index:2;background:url(images/mail.png) center/contain no-repeat;
  clip-path:polygon(0 22%,13.5% 22.4%,16% 28%,25% 36%,39% 46%,41% 41%,46% 41%,48% 37%,55% 36%,58% 41%,64% 37%,68% 31%,78% 17%,81% 12%,83% 6.1%,100% 0,100% 100%,0 100%);

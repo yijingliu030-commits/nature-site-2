@@ -31,7 +31,7 @@ body.landing .reel{min-height:570px;container-type:size}
 .sprig:hover svg,.sprig:active svg{transform:skewX(22deg) rotate(9deg)}
 @keyframes breeze{from{rotate:-4deg}to{rotate:5deg}}
 .bank .dew{position:absolute;left:42.5%;top:67.5%;translate:-50% -50%;width:4.8%;height:auto;aspect-ratio:1;min-width:22px;background:radial-gradient(circle at 30% 20%,white 6%,#87a94c 15%,#bfd975 57%,white 85%);border:1px solid white;box-shadow:inset 0 -4px 7px white,0 3px 4px #38431786;backdrop-filter:blur(4px);padding:0;border-radius:100%}
-.dew:after{content:'✦';position:absolute;right:2%;top:-29%;color:white;text-shadow:0 0 6px gold}
+.dew:after{content:none;position:absolute;right:2%;top:-29%;color:white;text-shadow:0 0 6px gold}
 .dew.fall{animation:dewFall 1.65s both}
 @keyframes dewFall{24%{transform:translate(68%,62%)}50%{transform:translate(97%,310%) scale(.8,1.4)}56%,78%{transform:translate(97%,350%) scale(2,.2);opacity:0}79%{transform:scale(0);opacity:0}}
 .fieldBook{aspect-ratio:1.6;color:white}
@@ -61,8 +61,8 @@ body.landing .reel{min-height:570px;container-type:size}
 .fieldBook .tear{z-index:2}
 .fieldBook .entry{background:radial-gradient(ellipse 49% 47% at 50% 51%,#103b27 76%,transparent 100%)}
 .openedMail .sheet img{top:auto;bottom:5%;transform:none}
-.openedMail .sheet:before{content:'✧';position:absolute;right:12%;top:7%;color:#b47a37;font-size:34px;border:3px dotted #cca670;box-shadow:inset 0 0 0 3px #fff5d6,inset 0 0 0 4px #cca670;line-height:1.45;text-align:center;width:50px;rotate:7deg}
-.openedMail .sheet:after{content:'❧';position:absolute;left:6%;top:6%;color:#73932a;font-size:52px;rotate:-36deg}
+.openedMail .sheet:before{content:none;position:absolute;right:12%;top:7%;color:#b47a37;font-size:34px;border:3px dotted #cca670;box-shadow:inset 0 0 0 3px #fff5d6,inset 0 0 0 4px #cca670;line-height:1.45;text-align:center;width:50px;rotate:7deg}
+.openedMail .sheet:after{content:none;position:absolute;left:6%;top:6%;color:#73932a;font-size:52px;rotate:-36deg}
 .reel .tear,.fieldBook .tear{clip-path:inset(10% 0 0)}
 @media(max-width:750px){
 .openedMail .sheet:before,.openedMail .sheet:after{display:none}

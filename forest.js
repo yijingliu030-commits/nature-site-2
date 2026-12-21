@@ -11,7 +11,7 @@ pages.push('个人主页','立体种子')
 const faces=Array.from({length:4},(_,i)=>`<span class="portrait p${i}" role="img" aria-label="${['卷发','林间帽','小花','眼镜'][i]}"></span>`),face=()=>/^data:image\/jpeg;base64,[a-zA-Z0-9+/=]+$/.test(localStorage.portrait)?'<img class="portrait" alt="头像" src="'+localStorage.portrait+'">':faces[+localStorage.face||0],seen=new Set(JSON.parse(localStorage.seen||'[]'))
 let current=0,cleanup=()=>{},move=()=>{},weather,changeSeed
 function oldHome(){
- return `<div class="woods"><div class="intro"><div class="k">✦　7—9 岁 · 地下生态探索</div>
+ return `<div class="woods"><div class="intro"><div class="k">7—9 岁 · 地下生态探索</div>
  <h1>树根下面<br><span>藏着一座看不见的城市。</span></h1>
  <p>树根和真菌在地下手拉手。菌丝能帮树根寻找水和养分，树也会把叶子做的食物分给真菌。</p>
  ${b('开始探索　→',1,'cta')} ${b('直接去玩',72)}</div>
@@ -193,6 +193,6 @@ function previous(){
  if(kind==='laboratory'&&p>=72)setupLab(p<72)
  window.scrollTo(0,0)
  }
- $('header').innerHTML='<nav>'+map(5,i=>b(['森林首页','自然图鉴','结构探索','共生奥秘','趣味互动'][i],[0,6,28,35,44][i],i===(p<6?0:p<13||p===76?1:p<35?2:p<44?3:4)?'on':''))+'</nav>'+row(b('☆ 探索手记',68,'book')+b(face()+'<span hidden>个人主页</span>',75,'avatar'))
+ $('header').innerHTML='<nav>'+map(5,i=>b(['森林首页','自然图鉴','结构探索','共生奥秘','趣味互动'][i],[0,6,28,35,44][i],i===(p<6?0:p<13||p===76?1:p<35?2:p<44?3:4)?'on':''))+'</nav>'+row(b('探索手记',68,'book')+b(face()+'<span hidden>个人主页</span>',75,'avatar'))
 }
 

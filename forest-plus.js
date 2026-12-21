@@ -125,7 +125,7 @@ function soundSwitch(key){
  const el=document.createElement('button'),music=key==='music'
  el.className='soundToggle'
  function label(){
- el.textContent=(music?'♫ ':'')+(music?L('音乐','Music'):L('音效','SFX'))+' '+(sounds[key]?L('开','On'):L('关','Off'))
+ el.textContent=(music?L('音乐','Music'):L('音效','SFX'))+' '+(sounds[key]?L('开','On'):L('关','Off'))
  el.setAttribute('aria-pressed',sounds[key])
  }
  el.onclick=()=>{sounds[key]=!sounds[key];localStorage[music?'bgm':'fx']=sounds[key]?'on':'off';label();activateSound();if(!music&&sounds.fx)playEffect(el)}

@@ -24,7 +24,7 @@ button{cursor:pointer;padding:5px 9px;border-radius:12px;transition:.22s}button:
 #log p{margin:10px 0}#log .q{margin-left:auto;background:#e1ebd3;width:fit-content;padding:6px 13px;border-radius:16px 16px 2px 16px}
 #tips{display:grid;justify-items:start;border-top:1px solid #e1dfcc;padding:6px 0;max-height:126px;overflow:auto}
 #tips button{text-align:left;color:#395d3f;min-height:34px;padding:4px 8px}
-#tips button:before{content:'✧';color:#976d22;margin-right:7px}
+#tips button:before{content:none;color:#976d22;margin-right:7px}
 #controls,#voice{font-size:15px;gap:1px}
 #controls button,#voice button{padding:4px 7px}
 #voice input{width:74px}form{flex-wrap:nowrap;background:white;border:1px solid #cecfb5;border-radius:16px;padding:4px}

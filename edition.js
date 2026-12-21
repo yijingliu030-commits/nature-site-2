@@ -4,7 +4,7 @@ const species=['黑杨 · Populus nigra','玉米 · Zea mays','马尾松 · Pinu
 const facts=['风吹过河岸，叶片来回摆动。看看叶柄连接叶片的位置，再沿树干往下找细根。','茎顶的雄花撒出花粉。玉米须是雌花的一部分，花粉落在上面，受精后才会形成籽粒。','针叶通常两根一束。树干外面有厚厚的树皮，地下的短根能与真菌相遇。','伞盖下方一片片薄薄的菌褶能产生孢子。土里的菌丝才是和树根接触的部分。野外的蘑菇不能随便尝。','丛枝像一棵倒映在细胞里的小树。许多细枝让它和植物有更多地方交换养分。','切开子实体，里面有像豆子一样的小室。孢子成熟后，内部会逐渐变成粉末。']
 const tip=['实拍中看分叉的根尖。包在外面的菌丝形成菌套，细胞间的部分需要看切片。','绿色发亮的小枝是经过标记的丛枝。在根里，它们并不会发出这种光。','论文图版里，H 指细胞间的哈蒂氏网，ih 指进入细胞的菌丝。点击放大找一找。']
 const credit='<a href="sources.html" target="_blank">照片出处</a>'
-const title=(n,t)=>'<div class="folio">✳　'+n+'　／　菌根观察志</div><h2>'+t+'</h2>'
+const title=(n,t)=>'<div class="folio">'+n+'　／　菌根观察志</div><h2>'+t+'</h2>'
 const growth=(i,s)=>pic(i+[6,9,12,12][s])
 function jump(id){document.getElementById(id).scrollIntoView({behavior:'smooth'})}
 function home(){return `<div class="cover">

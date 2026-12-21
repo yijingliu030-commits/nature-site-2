@@ -38,7 +38,7 @@ function tip(s,ms=2800){
 }
 function visibility(){
  hide('dock',mini||away||!panel.hidden);hide('return',!mini&&!away)
- $('return').textContent=away?'✧':'森森';$('return').ariaLabel='重新显示森森'
+ $('return').textContent='森森';$('return').ariaLabel='重新显示森森'
  motion.hide(host.hasAttribute("home")||document.hidden||mini||away);place()
 }
 document.addEventListener('visibilitychange',visibility)

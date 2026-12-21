@@ -42,7 +42,7 @@ function journal(){
  return '<div class="notebook"><div><small>小小自然研究员　/　观察记录</small><h2>我的研究手记</h2><p>已看过 '+seen.size+' 份标本　·　获得 '+marks.size+' 枚印章</p>'+row(order.map(i=>b(spec(i)+pages[7+i],i+7,seen.has(i)?'found':'unseen')).join(''))+'</div><div><h3>今天发现了什么？</h3><select aria-label="记录对象" onchange="loadNote()">'+map(6,i=>'<option value="'+i+'" '+(i===current?'selected':'')+'>'+pages[i+7]+'</option>')+'</select><textarea maxlength="300" placeholder="我发现……" aria-label="观察内容"></textarea>'+row(b('保存在本机','saveNote()','cta')+b('再去观察','go(7+Number(document.querySelector(\'select\').value))'))+'</div></div>'+row(map(6,i=>b((marks.has(i)?'✦ ':'○ ')+games[i],starts[i],marks.has(i)?'on':'')))
 }
 function loadNote(){$('textarea').value=localStorage['fieldNote'+$('select').value]||''}
-function saveNote(){localStorage['fieldNote'+$('select').value]=$('textarea').value;msg('✦　手记已保存')}
+function saveNote(){localStorage['fieldNote'+$('select').value]=$('textarea').value;msg('手记已保存')}
 function draw(){
  document.querySelectorAll('dialog').forEach(d=>d.close())
  const dest=Number(location.hash.slice(1))

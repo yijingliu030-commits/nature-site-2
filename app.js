@@ -19,7 +19,7 @@ return '<section><aside>'+b('‹ 图鉴目录',6)+b('整体',7+i,k<0?'on':'')+ma
 
 const rain=n=>'<div class="rain">'+map(n,i=>'<b style="left:'+Math.random()*100+'%;animation-delay:-'+Math.random()+'s"></b>')+'</div>'
 function intro(){
-if(!p)return '<div class="hero"><div class="k">✦　菌 根 探 索 记　✦</div><h1>森林地下城</h1><p>树根和真菌，藏着什么小秘密？</p>'+b('开始探索　→',1,'gold')+'</div>'+hot('认识乳菇',10,14,62)+hot('地下世界 ↓',4,50,84)+hot('种子小屋',2,86,62)
+if(!p)return '<div class="hero"><div class="k">菌 根 探 索 记</div><h1>森林地下城</h1><p>树根和真菌，藏着什么小秘密？</p>'+b('开始探索　→',1,'gold')+'</div>'+hot('认识乳菇',10,14,62)+hot('地下世界 ↓',4,50,84)+hot('种子小屋',2,86,62)
 if(p===1)return head('林间寻踪','点一点亮斑，看看森林里住着谁。')+hot('找树叶',3,18,24)+hot('找真菌',6,15,59)+hot('选种子',2,83,57)+hot('跟着根走 ↓',4,50,82)
 if(p<4)return head(p===2?'选一粒种子':'从哪株植物开始？',p===2?'看看它们靠什么旅行。':'从叶片一路找到根。')+row(map(3,i=>p===2?b('<span class="seed" style="transform:scale('+[.48,1,.7][i]+');filter:hue-rotate('+[20,0,-18][i]+'deg)"></span><br>'+['杨树 · 飘着绒毛','玉米 · 金黄的籽粒','马尾松 · 带小翅膀'][i],'pick('+i+',76)','tile'):tile(i,7+i)))
 return head(p===4?'泥土下的细线':'根和真菌组成了菌根',p===4?'粗的是树根。找找缠在根边的金色细线。':'细线叫菌丝。它能伸到根够不到的小土缝里。')+(p===4?hot('观察菌丝',5,61,58):row(b('看根的里面',28)+b('看它们交换养分',35,'gold')))}
@@ -40,7 +40,7 @@ function quiz(i,isType){
 let end=isType?67:57
 return head(isType?'这是什么菌根？':'谁是'+pages[7+i]+'的伙伴？',(i+1)+' / 3　'+(isType?'找一找细胞里的橙线。':i===2?'这组伙伴在不同条件下能形成不同类型。':'按图鉴里的例子选一选。'))+(isType?panel(chart(i)):tile(i,7+i,'查看线索'))+row(map(3,j=>{let v=(j+i*2+1)%3;return b(isType?types[v]:pages[v+10],v===i?p===end?'win('+(isType?5:2)+',68)':p+1:"msg('"+(isType?expl[i]:desc[i+3].split('。')[0])+"')")}))}
 function game(){
-if(p===44||p===68)return panel('<h2>'+(p===44?'森林实验营':'我的森林印章　'+marks.size+' / 6')+'</h2>'+row(map(6,i=>b((marks.has(i)?'★ ':'○ ')+games[i],starts[i],marks.has(i)?'on':'')))+row(b('手势实验',72,'gold')+b('相机观察',69)))
+if(p===44||p===68)return panel('<h2>'+(p===44?'森林实验营':'我的森林印章　'+marks.size+' / 6')+'</h2>'+row(map(6,i=>b((marks.has(i)?'● ':'○ ')+games[i],starts[i],marks.has(i)?'on':'')))+row(b('手势实验',72,'gold')+b('相机观察',69)))
 if(p<=49){let i=p-45;return head(pages[a+7]+' · '+pages[p],['拖到土坑里，或直接点土坑。','给种子盖一层松松的土。','加一点水，让种子吸足水。','过了一段时间，第一条小根钻出来了。','嫩芽向上长。再过很久，它才会长成图鉴里的样子。'][i])+ (i===2?rain(36):'')+'<div class="play">'+(i===4?'<div class="sprout">'+seedling(a)+'</div>':(i===3?'<svg width="130" height="165" class="sprout"><path d="M60 30Q20 75 75 96T67 155" stroke="#fff6c5" stroke-width="9" fill="none"/><ellipse cx="60" cy="30" rx="26" ry="30" fill="#ffc75e"/></svg>':i===0?'<span class="seed"></span>'+b('放进土坑',46,'hole'):b(i===1?'盖上泥土':'滴一点水',p+1,'hole')))+'</div>'+row(i<3?b('重选种子',2):i===3?b('等待出苗 →',49,'gold'):b('领取印章','win(0,68)','gold'))}
 if(p<=53){let i=p-50;return (i===1?'<div class=drought></div>':i===3?'<div class=flood></div>':'')+rain([0,5,52,165][i])+head('小雨量实验室',['选择雨量，看看持续一段时间会怎样。','土干了，叶子打蔫。菌丝能找到的水也少了。','土壤湿润，根可以呼吸，菌丝也能帮忙吸水。','土缝灌满水，根缺氧，菌根的工作也可能受影响。'][i])+flow([2,0,5,4][i])+row(map(3,j=>b(['少雨','适量','连续大雨'][j],51+j,i===j+1?'on':''))+ (i===2?b('领取印章','win(1,68)','gold'):b('让根喝够水，又能呼吸','msg(\'试试适量的雨水。\')')))}
 if([54,61,64].includes(p))return panel('<h2>'+pages[p]+'</h2>'+tasks[[54,58,61,64].indexOf(p)]+b('开始挑战 →',p+1,'gold'))

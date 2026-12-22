@@ -444,6 +444,8 @@ button:active, [role="button"]:active, .beacon:active {
 /* seed-in-pit-position */
 body.laboratory .studio[data-weather] .nursery {
   bottom: 13.5%;
+  scale: 0.7;
+  transform-origin: center bottom;
 }
 @media (max-width: 750px) {
   body.laboratory .studio[data-weather] .nursery {

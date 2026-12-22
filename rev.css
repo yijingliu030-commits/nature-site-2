@@ -172,7 +172,7 @@ html body[data-page="61"] main .panel h2{font-size:clamp(30px,4vw,46px)}
 /* Fixed cross-section throughout planting. Only the seed and surface moisture change. */
 :is(.bed,.demoSoil) .tileSoil{background-position:100% 0}
 :is(.bed,.demoSoil) .pit{visibility:hidden}
-body.laboratory .studio[data-weather] #effect:after{background:linear-gradient(transparent,rgba(20,113,155,calc(var(--moist)*.52))),url(images/fast/bed.webp) center/100% 100% no-repeat;aspect-ratio:836/470;height:auto;bottom:6%;border-radius:0;mask-image:linear-gradient(transparent 4%,black 37%,black 94%,transparent)}
+body.laboratory .studio[data-weather] #effect:after{background:linear-gradient(transparent,rgba(20,113,155,calc(var(--moist)*.52))),url(images/fast/bed-cut.webp) center/100% 100% no-repeat;aspect-ratio:836/470;height:auto;bottom:6%;border-radius:0;-webkit-mask-image:url(images/fast/bed-cut.webp);-webkit-mask-size:100% 100%;-webkit-mask-repeat:no-repeat;mask-image:url(images/fast/bed-cut.webp);mask-size:100% 100%;mask-repeat:no-repeat}
 [data-page="46"] .bed>img{width:19%;height:30%;left:40.5%;bottom:13%;rotate:65deg;animation:none}
 .bed.working .pit+img{opacity:1;transition:bottom .75s ease-in,rotate .75s}
 

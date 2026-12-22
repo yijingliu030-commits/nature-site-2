@@ -443,20 +443,24 @@ button:active, [role="button"]:active, .beacon:active {
 
 /* seed-in-pit-position */
 body.laboratory .studio[data-weather] .nursery {
-  left: calc((100% - var(--tool)) / 2 - 4%) !important;
+  left: calc((100% - var(--tool)) / 2) !important;
+  bottom: 15.5% !important;
+  height: 36% !important;
+  width: 17% !important;
   --growth: 0.54;
-  bottom: 17% !important;
-  height: 35% !important;
-  width: 22.4% !important;
   scale: 1 !important;
   transform-origin: center bottom;
 }
+body.laboratory .studio[data-weather] .nursery img:is([src$="/6.png"], [src$="/7.png"], [src$="/8.png"]) {
+  height: 32% !important;
+  bottom: 8% !important;
+}
 @media (max-width: 750px) {
   body.laboratory .studio[data-weather] .nursery {
-    left: calc(50% - 6%) !important;
-    top: 22vh !important;
+    left: 50% !important;
+    top: 24vh !important;
     bottom: auto !important;
-    height: 19vh !important;
-    width: 38.5% !important;
+    height: 20vh !important;
+    width: 30% !important;
   }
 }

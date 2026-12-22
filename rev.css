@@ -443,13 +443,17 @@ button:active, [role="button"]:active, .beacon:active {
 
 /* seed-in-pit-position */
 body.laboratory .studio[data-weather] .nursery {
-  bottom: 13.5%;
-  scale: 0.7;
+  bottom: 13.5% !important;
+  height: 35% !important;
+  width: 22.4% !important;
+  scale: 1 !important;
   transform-origin: center bottom;
 }
 @media (max-width: 750px) {
   body.laboratory .studio[data-weather] .nursery {
-    top: 17vh;
-    bottom: auto;
+    top: 25vh !important;
+    bottom: auto !important;
+    height: 19vh !important;
+    width: 38.5% !important;
   }
 }

@@ -131,7 +131,7 @@ function setupLab(ar){
  let message=problem||['先握拳，让阳光照一照。','张开手掌，下一场小雨。','再握拳，迎接新叶！','成功！小苗长出了新叶。'][step]
  info.innerHTML='<strong>'+message+'</strong><br>土壤水分　'+Math.round(water)+'%<progress max="100" value="'+water+'"></progress>晴 → 小雨 → 晴　'+step+' / 3<progress max="3" value="'+(step+Math.min(.99,held/10))+'"></progress>'
  let key=step+problem+a
- if(plant.dataset.state!==key){plant.dataset.state=key;const prior=plant.firstElementChild;plant.innerHTML='<div class="nursery">'+(growth(a,step))+'</div>';plant.style.setProperty('--growth',[.54,.64,.80,1][step]);growTransition(plant,prior,step);plant.style.filter=problem?'sepia(1) brightness(.8)':''}
+ if(plant.dataset.state!==key){plant.dataset.state=key;const prior=plant.firstElementChild;plant.style.setProperty('--growth',[.54,.64,.80,1][step]);plant.innerHTML='<div class="nursery">'+(growth(a,step))+'</div>';growTransition(plant,prior,step);plant.style.filter=problem?'sepia(1) brightness(.8)':''}
  $('.studio').style.setProperty('--moist',water/100);$('.studio').classList.toggle('wet',water>=90)
  }
  function tick(){

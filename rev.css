@@ -444,6 +444,7 @@ button:active, [role="button"]:active, .beacon:active {
 /* seed-in-pit-position */
 body.laboratory .studio[data-weather] .nursery {
   left: calc((100% - var(--tool)) / 2 - 4%) !important;
+  --growth: 0.54;
   bottom: 17% !important;
   height: 35% !important;
   width: 22.4% !important;

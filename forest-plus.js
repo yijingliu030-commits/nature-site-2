@@ -35,7 +35,7 @@ function holdSpin(el,fn){
  for(const name of ['pointerup','pointercancel','pointerleave'])el.addEventListener(name,()=>clearTimeout(timer))
 }
 function growTransition(plant,prior,step){
- if(low())return
+ if(low()||!prior)return
  if(prior){
  plant.append(prior)
  prior.animate([{opacity:1},{opacity:0}],{duration:600,fill:'forwards'}).onfinish=()=>prior.remove()
